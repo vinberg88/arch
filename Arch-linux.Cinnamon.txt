@@ -1,12 +1,12 @@
-ARCH and Cinnamon Desktop - WSL - How to install Cinnamon via Arch and Windows 11 - X410 - Linux - 2024
-
-How to install Xfce4 via Arch - TEXT VIA GITHUB.
-Comming SONE...
-
-How to install Xfce4 via Arch - MOVIE VIA YOUTUBE
-Comming SONE...
+ARCH and Cinnamon Desktop - WSL - How to install Cinnamon via Arch and Windows 11 - X410 - Linux - 2026
 
 Instll ARCH LINUX via POWERSHELL: wsl --install archlinux
+
+How to install Cinnamon Desktop via Arch - TEXT VIA GITHUB.
+https://github.com/vinberg88/arch/blob/main/Arch-linux.Cinnamon.txt
+
+How to install Cinnamon Desktop via Arch - MOVIE VIA YOUTUBE
+Comming SONE...
 
 Tools that i use for WSL and ARCH LINUX - 2026 - Cinnamon Desktop - 2026
 
@@ -98,6 +98,7 @@ echo '%wheel ALL=(ALL:ALL) ALL' > /etc/sudoers.d/10-wheel
 useradd -m -G wheel -s /bin/bash adolf
 passwd adolf
 printf '\n[user]\ndefault=adolf\n' >> /etc/wsl.conf
+
 
 -----------------------------------------------------------
 
