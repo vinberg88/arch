@@ -80,7 +80,7 @@ Each desktop section can contain a screenshot, a short description, the required
 
 > **Desktop guides will be kept short on this main page.** Full installation instructions, scripts and troubleshooting can live in separate files so the README stays easy to navigate.
 
-## KDE Plasma 6 + X410
+## KDE Plasma 6 + X410 + ARCH LINUX
 
 <p align="center">
   <a href="https://github.com/vinberg88/arch/blob/main/Arch-KDE6-2026.txt">
