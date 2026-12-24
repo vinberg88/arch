@@ -80,6 +80,43 @@ Each desktop section can contain a screenshot, a short description, the required
 
 > **Desktop guides will be kept short on this main page.** Full installation instructions, scripts and troubleshooting can live in separate files so the README stays easy to navigate.
 
+---
+
+## Cinnamon Desktop and ARCH LINUX - WSL
+
+HOW TO INSTALL Cinnamon Desktop via ARCH - [SETUP AND TEXT VIA GITHUB](https://github.com/vinberg88/arch/blob/main/Arch-linux.Cinnamon.txt)
+
+HOW TO INSTALL Cinnamon Desktop via ARCH - [Movie SETUP VIA YOUTUBE](https://www.youtube.com/@mattiasvinberg) Comming SONE...
+
+About Arch Linux - https://archlinux.org
+
+Arch Linux, a lightweight and flexible Linux® distribution that tries to Keep It Simple. Arch
+Linux is an independently developed, x86-64 general purpose GNU/Linux distribution that strives to 
+provide the latest stable versions of most software by following a rolling-release model. The default
+installation is a minimal base system, configured by the user to only add what is purposely required. The
+best Arch-based Linux distros make it simple and easy to carry the power and flexibility of Arch Linux into 
+a desktop friendly package. The best Arch-based Linux distros provide impressive customizability. Arch
+adheres to a rolling release model, which means you can install it once and keep updating it till eternity.
+
+<p align="center">
+  <a href="https://github.com/vinberg88/arch/blob/main/Arch-linux.Cinnamon.txt">
+<img width="1920" height="1080" alt="Arch-linux Cinnamon" src="https://github.com/user-attachments/assets/875bed8a-6131-4b5b-b35a-c3deab965626" />
+  </a>
+</p>
+
+About Cinnamon Desktop - https://ubuntucinnamon.org
+
+Community-driven, featuring Linux Mint’s Cinnamon Desktop with Ubuntu at the core, packed fast and full
+of features, here is the most traditionally modern desktop you will ever love. Cinnamon takes the more traditional
+approach of a GNOME 2 and MATE-like desktop. Similar to Windows 7, it is easy to transition from your Windows
+system to Ubuntu Cinnamon, and even if you still prefer to keep Windows on the side, you can always dual-boot
+Windows and Ubuntu Cinnamon.
+
+Regards,
+Mattias Vinberg
+
+---
+
 ## KDE Plasma 6 + X410 + ARCH LINUX
 
 <p align="center">
