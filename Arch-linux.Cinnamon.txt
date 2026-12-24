@@ -1,0 +1,326 @@
+ARCH and Cinnamon Desktop - WSL - How to install Cinnamon via Arch and Windows 11 - X410 - Linux - 2024
+
+How to install Xfce4 via Arch - TEXT VIA GITHUB.
+Comming SONE...
+
+How to install Xfce4 via Arch - MOVIE VIA YOUTUBE
+Comming SONE...
+
+Instll ARCH LINUX via POWERSHELL: wsl --install archlinux
+
+Tools that i use for WSL and ARCH LINUX - 2026 - Cinnamon Desktop - 2026
+
+X410 - Xserver for windows 11 - So you have a Desktop TO See in Windows 11.
+https://apps.microsoft.com/detail/9pm8lp83g3l3?hl=en-US&gl=US
+
+Raft WSL - Handel WSL image easy and Linux for WSL and Windows 11.
+https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
+
+WSL UI - This tool is free and works like Raft WSL.
+https://apps.microsoft.com/detail/9p8548knj2m9?hl=sv-SE&gl=SE
+
+
+                  -`                     Media Mattias Vinberg - Stockholm - Sweden - 2026
+                 .o+`                    
+                `ooo/                    OS: Arch Linux x86_64 FOR WSL
+               `+oooo:                   
+              `+oooooo:                  Host: Windows Subsystem for Linux - archlinux (3.0.5.0)
+              -+oooooo+:                
+            `/:-:++oooo+:                Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+           `/++++/+++++++:               
+          `/++++++++++++++:              Desktop for LINUX AND WSL - ARCH - Cinnamon Desktop
+         `/+++ooooooooooooo/`            
+        ./ooosssso++osssssso+`           OS: Windows 11 Pro for Workstations Insider Preview (26H2) x86_64
+       .oossssso-````/ossssss+`          
+      -osssssso.      :ssssssso.         Find MORE For wsl HERE: https://github.com/vinberg88
+     :osssssss/        osssso+++.        
+    /ossssssss/        +ssssooo/-        Mail - vinberg@duck.com
+  `/ossssso+/:-        -:/+osssso+-      
+ `+sso+:-`                 `.-/+oso:     Find More About ARCH HERE: https://github.com/vinberg88/arch
+`++:.                           `-/+/    
+.`                                 `/    THANK YOU FOR TESTING ARCH AND Cinnamon Desktop FOR WSL - 2026                                        
+
+
+About Arch Linux - https://archlinux.org
+
+Arch Linux, a lightweight and flexible Linux® 
+distribution that tries to Keep It Simple. Arch
+Linux is an independently developed, x86-64 general
+purpose GNU/Linux distribution that strives to 
+provide the latest stable versions of most software 
+by following a rolling-release model. The default
+installation is a minimal base system, configured by
+the user to only add what is purposely required. The
+best Arch-based Linux distros make it simple and easy
+to carry the power and flexibility of Arch Linux into 
+a desktop friendly package. The best Arch-based Linux
+distros provide impressive customizability. Arch
+adheres to a rolling release model, which means you can
+install it once and keep updating it till eternity.
+
+About Cinnamon Desktop - https://ubuntucinnamon.org
+
+Community-driven, featuring Linux Mint’s Cinnamon 
+Desktop with Ubuntu at the core, packed fast and full
+of features, here is the most traditionally modern desktop
+you will ever love. Cinnamon takes the more traditional
+approach of a GNOME 2 and MATE-like desktop. Similar to
+Windows 7, it is easy to transition from your Windows
+system to Ubuntu Cinnamon, and even if you still prefer
+to keep Windows on the side, you can always dual-boot
+Windows and Ubuntu Cinnamon.
+
+Want more stuff about WSL - https://github.com/vinberg88
+
+OLD PAGE - https://github.com/vinberg88/opensuse
+
+Wsl info page - https://vinberg88.github.io
+
+WSL stands for Windows Subsystem for Linux, a feature
+of Windows that allows users to run a Linux environment
+directly on their Windows machine without needing a 
+separate virtual machine or dual-booting.
+
+-------------------------------------------------------------
+
+Lets start install for ARCH Linux and and Cinnamon DESKTOP FOR WSL - 2026
+
+Instll ARCH LINUX via POWERSHELL: wsl --install archlinux
+
+------------------------------------------------------------
+
+Run this as root USER. Change ADOLF to your username.
+
+pacman-key --init
+pacman-key --populate archlinux
+pacman -Syu sudo git python nano bash git curl wget
+echo '%wheel ALL=(ALL:ALL) ALL' > /etc/sudoers.d/10-wheel
+useradd -m -G wheel -s /bin/bash adolf
+passwd adolf
+printf '\n[user]\ndefault=adolf\n' >> /etc/wsl.conf
+
+-----------------------------------------------------------
+
+                  -`                     Media Mattias Vinberg - Stockholm - Sweden - 2026
+                 .o+`                    
+                `ooo/                    OS: Arch Linux x86_64 FOR WSL
+               `+oooo:                   
+              `+oooooo:                  Host: Windows Subsystem for Linux - archlinux (3.0.5.0)
+              -+oooooo+:                
+            `/:-:++oooo+:                Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+           `/++++/+++++++:               
+          `/++++++++++++++:              Desktop for LINUX AND WSL - ARCH - Cinnamon Desktop
+         `/+++ooooooooooooo/`            
+        ./ooosssso++osssssso+`           OS: Windows 11 Pro for Workstations Insider Preview (26H2) x86_64
+       .oossssso-````/ossssss+`          
+      -osssssso.      :ssssssso.         Find MORE For wsl HERE: https://github.com/vinberg88
+     :osssssss/        osssso+++.        
+    /ossssssss/        +ssssooo/-        Mail - vinberg@duck.com
+  `/ossssso+/:-        -:/+osssso+-      
+ `+sso+:-`                 `.-/+oso:     Find More About ARCH HERE: https://github.com/vinberg88/arch
+`++:.                           `-/+/    
+.`                                 `/    THANK YOU FOR TESTING ARCH AND Cinnamon Desktop FOR WSL - 2026                                        
+
+-----------------------------------------------------------
+
+Reboot ARCH and Login as normal user - REBOOT ARCH
+
+-----------------------------------------------------------
+
+Add this terminal: sudo nano /etc/pacman.conf
+
+And change this in bash.
+
+# Misc options
+#UseSyslog
+Color
+ILoveCandy
+#NoProgressBar
+##CheckSpace
+VerbosePkgLists
+ParallelDownloads = 20
+
+-------------------------------------------------------------
+
+Update Arch Linux by copy and paste this lines in Terminal.
+
+sudo pacman -Syu
+
+------------------------------------------------------------
+
+Install this programs for ARCH 
+
+sudo pacman -S bash git npm wget curl dialog go fakeroot dbus ibus
+
+------------------------------------------------------------
+
+Install Xorg and some tools. Approx install size is 100 MB.
+
+sudo pacman -S --needed xorg xorg-server networkmanager lightdm lightdm-gtk-greeter
+
+-----------------------------------------------------------
+
+Install YAY helper for easy installation
+
+sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
+
+Type in terminal: cd
+
+-----------------------------------------------------------
+
+Install fastfetch so we can see where we are in installation of ARCH
+
+Copy and paste in terminal: yay -S fastfetch
+
+To test fastfetch type this in terminal after install: fastfetch
+
+
+                  -`                     Media Mattias Vinberg - Stockholm - Sweden - 2026
+                 .o+`                    
+                `ooo/                    OS: Arch Linux x86_64 FOR WSL
+               `+oooo:                   
+              `+oooooo:                  Host: Windows Subsystem for Linux - archlinux (3.0.5.0)
+              -+oooooo+:                
+            `/:-:++oooo+:                Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+           `/++++/+++++++:               
+          `/++++++++++++++:              Desktop for LINUX AND WSL - ARCH - Cinnamon Desktop
+         `/+++ooooooooooooo/`            
+        ./ooosssso++osssssso+`           OS: Windows 11 Pro for Workstations Insider Preview (26H2) x86_64
+       .oossssso-````/ossssss+`          
+      -osssssso.      :ssssssso.         Find MORE For wsl HERE: https://github.com/vinberg88
+     :osssssss/        osssso+++.        
+    /ossssssss/        +ssssooo/-        Mail - vinberg@duck.com
+  `/ossssso+/:-        -:/+osssso+-      
+ `+sso+:-`                 `.-/+oso:     Find More About ARCH HERE: https://github.com/vinberg88/arch
+`++:.                           `-/+/    
+.`                                 `/    THANK YOU FOR TESTING ARCH AND Cinnamon Desktop FOR WSL - 2026                                        
+
+-----------------------------------------------------------
+
+Extra programs to install. You need this programs =]
+
+yay -S google-chrome blanket gimp libreoffice gnome-terminal
+
+-----------------------------------------------------------
+
+Install Cinnamon desktop for ARCH
+
+Total Download Size:   110 MiB
+Approx install size:   500 MiB
+
+4. Paste in terminal: sudo pacman -S cinnamon gnome-terminal
+
+-----------------------------------------------------------
+
+Install this for ARCH - display manager
+
+
+sudo pacman -S lightdm lightdm-gtk-greeter
+
+sudo systemctl enable lightdm
+
+sudo systemctl enable NetworkManager
+
+------------------------------------------------------
+
+Fix IP problem for X410. Cant find screen problem - ARCH AND Cinnamon Desktop
+
+OPEN POWERSHELL FROM MICROSOFT AND TYPE: ipconfig
+
+SAVE IP HERE FOR KDE 6 AND MANJARO: 172.28.32.1
+
+NOTE - Importent to look for ip. Last lines are IP-numbers for WSL in POWERSHELL so xserver works.
+
+NOW GO BACK TO ARCH Terminal and paste this.
+
+sudo systemctl unmask systemd-resolved.service
+sudo systemctl enable systemd-resolved.service
+
+sudo ls -l /etc/resolv.conf
+sudo mv /etc/resolv.conf /tmp/resolv.conf.bak
+sudo nano /etc/resolv.conf
+
+nameserver 172.28.32.1 <-- put your ip number here from powershell and add nameserver.
+
+sudo chattr +i /etc/resolv.conf
+sudo systemctl restart systemd-resolved
+sudo cat /etc/resolv.conf
+
+DONE - alot of problem fixed ARCH AND Cinnamon Desktop - 2026
+
+------------------------------------------------------
+
+                  -`                     Media Mattias Vinberg - Stockholm - Sweden - 2026
+                 .o+`                    
+                `ooo/                    OS: Arch Linux x86_64 FOR WSL
+               `+oooo:                   
+              `+oooooo:                  Host: Windows Subsystem for Linux - archlinux (3.0.5.0)
+              -+oooooo+:                
+            `/:-:++oooo+:                Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+           `/++++/+++++++:               
+          `/++++++++++++++:              Desktop for LINUX AND WSL - ARCH - Cinnamon Desktop
+         `/+++ooooooooooooo/`            
+        ./ooosssso++osssssso+`           OS: Windows 11 Pro for Workstations Insider Preview (26H2) x86_64
+       .oossssso-````/ossssss+`          
+      -osssssso.      :ssssssso.         Find MORE For wsl HERE: https://github.com/vinberg88
+     :osssssss/        osssso+++.        
+    /ossssssss/        +ssssooo/-        Mail - vinberg@duck.com
+  `/ossssso+/:-        -:/+osssso+-      
+ `+sso+:-`                 `.-/+oso:     Find More About ARCH HERE: https://github.com/vinberg88/arch
+`++:.                           `-/+/    
+.`                                 `/    THANK YOU FOR TESTING ARCH AND Cinnamon Desktop FOR WSL - 2026                                        
+
+-----------------------------------------------------------
+
+
+Type in terminal: sudo nano ~/.bash_Arch_desktop
+
+Paste this in terminal and save:
+
+export XDG_SESSION_TYPE=x11
+export XDG_SESSION_CLASS=user
+export GDK_BACKEND=x11
+
+export LIBGL_ALWAYS_SOFTWARE=1
+
+------------------------------------------------------
+
+Reboot - Reboot - Reboot - Reboot - Reboot - Reboot - Arch 
+
+------------------------------------------------------
+
+Start X410 for windows 11 and start Arch now its Time to start Cinnamon Desktop.
+
+
+Paste in terminal: export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print $2; exit;}'):0.0
+
+Paste in terminal: . ~/.bash_Arch_desktop
+
+Paste in terminal: dbus-launch cinnamon-session
+
+------------------------------------------------------------
+
+Regards Mattias Vinberg - ARCH - Cinnamon - X410 - WSL - Linux - Windows 11 - SWEDEN - 2026
+
+
+                  -`                     Media Mattias Vinberg - Stockholm - Sweden - 2026
+                 .o+`                    
+                `ooo/                    OS: Arch Linux x86_64 FOR WSL
+               `+oooo:                   
+              `+oooooo:                  Host: Windows Subsystem for Linux - archlinux (3.0.5.0)
+              -+oooooo+:                
+            `/:-:++oooo+:                Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+           `/++++/+++++++:               
+          `/++++++++++++++:              Desktop for LINUX AND WSL - ARCH - Cinnamon Desktop
+         `/+++ooooooooooooo/`            
+        ./ooosssso++osssssso+`           OS: Windows 11 Pro for Workstations Insider Preview (26H2) x86_64
+       .oossssso-````/ossssss+`          
+      -osssssso.      :ssssssso.         Find MORE For wsl HERE: https://github.com/vinberg88
+     :osssssss/        osssso+++.        
+    /ossssssss/        +ssssooo/-        Mail - vinberg@duck.com
+  `/ossssso+/:-        -:/+osssso+-      
+ `+sso+:-`                 `.-/+oso:     Find More About ARCH HERE: https://github.com/vinberg88/arch
+`++:.                           `-/+/    
+.`                                 `/    THANK YOU FOR TESTING ARCH AND Cinnamon Desktop FOR WSL - 2026                                        
+
+-----------------------------------------------------------
