@@ -1,6 +1,8 @@
+
+
 <p align="center">
   <a href="https://github.com/vinberg88">
-    <img width="518" height="178" alt="Arch Linux" src="https://github.com/user-attachments/assets/a6c4e5aa-1570-4026-9b78-d0b0ef5c51aa" />
+   <img width="816" height="406" alt="archwsl" src="https://github.com/user-attachments/assets/833f8699-d07f-4f89-8b9a-893bd1d33f4f" />
   </a>
 </p>
 
@@ -13,9 +15,6 @@ Download ARCH for WSL here - Setup User and Password from install - https://gith
 <img width="700" height="300" alt="arch-wsl-head" src="https://github.com/user-attachments/assets/4ca5a518-d0f8-43f1-9fc9-e1da9f73bd7a" />
   </a>
 </p>
-
-<img width="816" height="406" alt="archwsl" src="https://github.com/user-attachments/assets/833f8699-d07f-4f89-8b9a-893bd1d33f4f" />
-
 
 ---
 
