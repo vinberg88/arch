@@ -14,6 +14,9 @@ Download ARCH for WSL here - Setup User and Password from install - https://gith
   </a>
 </p>
 
+<img width="816" height="406" alt="archwsl" src="https://github.com/user-attachments/assets/833f8699-d07f-4f89-8b9a-893bd1d33f4f" />
+
+
 ---
 
 <h1 align="center">Arch Linux for WSL</h1>
