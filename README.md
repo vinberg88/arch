@@ -590,6 +590,14 @@ sudo pacman -S pacman-contrib
 
 ---
 
+<p align="center">
+  <a href="https://github.com/vinberg88">
+   <img width="663" height="310" alt="smallbanner" src="https://github.com/user-attachments/assets/57a2b84f-d427-485f-aba9-00c7065096a9" />
+  </a>
+</p>
+
+---
+
 # AUR support
 
 The **Arch User Repository (AUR)** contains community-maintained package build scripts.
