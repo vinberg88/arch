@@ -90,7 +90,7 @@ Each desktop section can contain a screenshot, a short description, the required
 
 HOW TO INSTALL Cinnamon Desktop via ARCH - [SETUP AND TEXT VIA GITHUB](https://github.com/vinberg88/arch/blob/main/Arch-linux.Cinnamon.txt)
 
-HOW TO INSTALL Cinnamon Desktop via ARCH - [Movie SETUP VIA YOUTUBE](https://www.youtube.com/@mattiasvinberg) Comming SONE...
+HOW TO INSTALL Cinnamon Desktop via ARCH - [Movie VIA YOUTUBE](https://www.youtube.com/watch?v=lrEbZEov0iI)
 
 About Arch Linux - https://archlinux.org
 
