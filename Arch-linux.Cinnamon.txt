@@ -6,7 +6,7 @@ How to install Cinnamon Desktop via Arch - TEXT VIA GITHUB.
 https://github.com/vinberg88/arch/blob/main/Arch-linux.Cinnamon.txt
 
 How to install Cinnamon Desktop via Arch - MOVIE VIA YOUTUBE
-Comming SONE...
+https://www.youtube.com/watch?v=lrEbZEov0iI
 
 Tools that i use for WSL and ARCH LINUX - 2026 - Cinnamon Desktop - 2026
 
