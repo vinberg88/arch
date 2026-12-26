@@ -10,6 +10,8 @@
 
 Download ARCH for WSL here - Setup User and Password from install - https://github.com/vinberg88/arch/releases/
 
+Or Instll ARCH LINUX via POWERSHELL: wsl --install archlinux
+
 <p align="center">
   <a href="https://github.com/vinberg88/arch/releases">
 <img width="700" height="300" alt="arch-wsl-head" src="https://github.com/user-attachments/assets/4ca5a518-d0f8-43f1-9fc9-e1da9f73bd7a" />
